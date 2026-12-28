@@ -1,6 +1,6 @@
 # Gabriel de Oliveira
 
-**Full Stack Software Engineer at InEvent** · São José dos Campos, Brazil · [LinkedIn](https://www.linkedin.com/in/gabrieloliveir/)
+**Full Stack Software Engineer | Applied AI** · InEvent · São José dos Campos, Brazil · [LinkedIn](https://www.linkedin.com/in/gabrieloliveir/)
 
 I build APIs and web applications for event organizers. At InEvent, I help develop an AI assistant that turns natural language requests into website edits. My work includes integrating LLM APIs and streaming responses to the interface.
 
