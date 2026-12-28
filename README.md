@@ -1,29 +1,22 @@
-<p align="center"><samp><strong>> Hi there! I'm Gabriel</strong>. :wave:
+# Gabriel de Oliveira
 
-<p align="center"><samp>> Software Developer</samp></p>
+**Full Stack Software Engineer at InEvent** · São José dos Campos, Brazil · [LinkedIn](https://www.linkedin.com/in/gabrieloliveir/)
 
-<div align="center">
-<p><samp><i>contact me:</i></p>
+I build APIs and web applications for event organizers. At InEvent, I help develop an AI assistant that turns natural language requests into website edits. My work includes integrating LLM APIs and streaming responses to the interface.
 
-<img src="https://img.shields.io/badge/linkedin-2E2E2E.svg?style=for-the-badge&logo=linkedin&logoColor=white">
-</div>
+I work with **Node.js, TypeScript, Python, PHP and Vue.js**. My public projects explore how software behaves when timing, load and failures matter.
 
+## Selected projects
 
----
+| Project | Engineering question | Built with |
+| --- | --- | --- |
+| [YouTube Lyrics Overlay](https://github.com/gecinco/youtube-lyrics-overlay) | How can a desktop app keep lyrics in sync with a browser tab? | Electron, Chrome extension |
+| [Queue processing](https://github.com/gecinco/fastify-queue-system) | How should a background worker handle failed jobs? | Fastify, BullMQ, Redis |
+| [Real-time PHP](https://github.com/gecinco/php-octane-realtime-platform) | How can multiple servers deliver live updates to connected clients? | Laravel Octane, Swoole, WebSockets |
+| [E-commerce API](https://github.com/gecinco/graphql-ecommerce-api) | How can nested GraphQL queries avoid repeated database calls? | Apollo Server, Prisma, DataLoader |
 
-<p><samp><strong><u>stacks:</u></strong></p>
+For a closer look at quality and operations, see my [TypeScript tests](https://github.com/gecinco/typescript-testing-examples) and [observability stack](https://github.com/gecinco/observability-stack-demo).
 
-<div>
-  <img src="https://img.shields.io/badge/Code-PHP-informational?style=flat&logo=php&logoColor=white&color=2E2E2E">
-  <img src="https://img.shields.io/badge/Code-VueJS-informational?style=flat&logo=vue.js&logoColor=white&color=2E2E2E">
-  <img src="https://img.shields.io/badge/Code-NodeJS-informational?style=flat&logo=node.js&logoColor=white&color=2E2E2E">
-  <img src="https://img.shields.io/badge/Code-JavaScript-informational?style=flat&logo=javascript&logoColor=white&color=2E2E2E">
-  <img src="https://img.shields.io/badge/Code-TypeScript-informational?style=flat&logo=typescript&logoColor=white&color=2E2E2E">
-  <img src="https://img.shields.io/badge/Code-Go-informational?style=flat&logo=go&logoColor=white&color=2E2E2E">
-</div>
+## What I'm studying
 
-<p><samp><strong><u>studying:</u></strong></p>
-<p><samp>> data & security</p>
-<p><samp>> artificial intelligence</p>
-
-<img src="coding.gif" width="140" align="right">
+I'm exploring retrieval-augmented generation (RAG), AI agents and LLM evaluation. One question I'm working on is how to measure whether a change to a prompt or retrieval strategy actually improves the answers users get.
